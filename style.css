@@ -108,6 +108,11 @@ summary:focus-visible {
   font-weight: bold;
 }
 
+.marca > span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 .monograma {
   flex-shrink: 0;
   font-family: Georgia, serif;
@@ -374,9 +379,9 @@ h1 {
   align-items: start;
 }
 
-/* Três projetos por linha em telas grandes. */
+/* Dois projetos por linha em computadores e tablets. */
 #projetos .cards-projetos {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: stretch;
 }
 
