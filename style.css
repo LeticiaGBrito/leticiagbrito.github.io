@@ -706,3 +706,91 @@ h1 {
     transition: none;
   }
 }
+
+/* ========================================
+   PROJETO PRINCIPAL — QUALITY ENGINEERING
+======================================== */
+/* Keep ordinary cards aligned when collapsed; avoid stretching
+   neighbouring cards if a secondary project's details are expanded. */
+#projetos .cards-projetos:has(> .projeto-card:not(#qa-credito-web-java) > .projeto-detalhes[open]) {
+  align-items: start;
+}
+
+#qa-credito-web-java {
+  grid-column: 1 / -1;
+  border-top-width: 5px;
+  border-color: #bcdcd7;
+  border-top-color: var(--verde);
+  background: linear-gradient(180deg, #f3fbf9 0%, var(--branco) 190px);
+}
+
+#qa-credito-web-java h3 {
+  font-family: Georgia, serif;
+  font-size: clamp(25px, 3vw, 34px);
+  line-height: 1.25;
+}
+
+#qa-credito-web-java .projeto-resumo,
+#qa-credito-web-java .projeto-tecnologias {
+  max-width: 90ch;
+}
+
+#qa-credito-web-java .projeto-indicadores {
+  gap: 10px;
+}
+
+#qa-credito-web-java .projeto-indicadores li {
+  border-color: #bcdcd7;
+  background: var(--verde-claro);
+  font-size: 13px;
+  padding: 8px 12px;
+  overflow-wrap: anywhere;
+}
+
+#qa-credito-web-java .projeto-indicadores li:first-child {
+  border-color: var(--verde-hover);
+  background: var(--verde-hover);
+  color: var(--branco);
+}
+
+#qa-credito-web-java .projeto-detalhes summary {
+  color: var(--verde-hover);
+}
+
+#qa-credito-web-java .projeto-relato {
+  max-width: 900px;
+}
+
+@media (min-width: 1101px) {
+  #projetos .cards-projetos {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 701px) and (max-width: 1100px) {
+  #projetos .cards-projetos > .projeto-card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 701px) {
+  #qa-credito-web-java .projeto-links {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    align-items: center;
+  }
+
+  #qa-credito-web-java .projeto-links .botao {
+    grid-column: span 3;
+  }
+
+  #qa-credito-web-java .projeto-links .link-projeto {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 700px) {
+  #qa-credito-web-java .projeto-indicadores li {
+    width: fit-content;
+    max-width: 100%;
+  }
+}
