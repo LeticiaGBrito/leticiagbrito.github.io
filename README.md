@@ -1,4 +1,3 @@
-
 # Portfólio Profissional — Leticia Gonçalves Brito Garcia Soares
 
 ## QA Sênior | QA Automation Engineer | Quality Engineer
@@ -9,37 +8,92 @@ Possuo 8 anos de experiência em qualidade de software, atuando em projetos dos 
 
 ## Tecnologias e práticas
 
+Conhecimentos desenvolvidos na atuação profissional e em projetos próprios de portfólio.
+
 | Área | Tecnologias e conhecimentos |
 |---|---|
 | Linguagens | Java, Python e JavaScript |
 | Automação Web | Playwright, Selenium WebDriver, Cucumber e Behave |
 | Automação de APIs | REST Assured, JUnit, Postman, Newman, Bruno e Swagger/OpenAPI |
-| Tipos de testes | Funcionais, exploratórios, regressão, smoke, integração, E2E, Web, Mobile e APIs REST |
-| Performance | k6 |
+| Tipos de testes | Unitários, funcionais, exploratórios, regressão, smoke, contrato, integração, E2E, Web, Mobile e APIs REST |
+| Performance | k6, Newman; smoke, load, stress, spike e soak (perfis validados no projeto Java) |
 | Banco de dados | SQL, Oracle e MongoDB |
 | Mensageria | Apache Kafka |
 | Observabilidade | Splunk, Grafana, New Relic, Datadog e CloudWatch |
-| CI/CD e versionamento | Jenkins, Git, GitHub, GitLab, Gradle e Allure |
-| Cloud e infraestrutura | AWS, Kubernetes e ArgoCD |
+| CI/CD e versionamento | Jenkins, Git, GitHub, GitLab, GitHub Actions, Gradle, proteção de branches e checks obrigatórios |
+| Relatórios e qualidade de código | Allure, HTML, JUnit XML, JaCoCo, SonarQube e Quality Gates |
+| Cloud e infraestrutura | AWS, Kubernetes, ArgoCD, Docker e Render |
 | Gestão e documentação | Jira, Azure DevOps e Confluence |
-| Metodologias e práticas | Scrum, BDD/Gherkin, Pair Programming, Code Review e Shift Left Testing |
+| Metodologias e práticas | Scrum, BDD/Gherkin, Pair Programming, Code Review, Shift Left Testing, Page Object Model e Design Patterns |
 | Inteligência Artificial | Validação de soluções de IA, RPA e Hiperautomação |
 
-## Projetos públicos de automação
+## Projetos públicos de automação e Quality Engineering
 
-O portfólio apresenta quatro projetos próprios, desenvolvidos para demonstrar conhecimentos técnicos e boas práticas de automação de testes.
+O portfólio apresenta quatro projetos próprios com **213 testes automatizados**, desenvolvidos para demonstrar práticas de automação, estratégia de qualidade, documentação e integração contínua. As aplicações utilizam regras fictícias de crédito.
 
 | Projeto | Principais tecnologias | Testes automatizados |
 |---|---|---:|
-| API de Crédito com Java | Java, REST Assured, JUnit e Gradle | 35 |
-| API de Crédito com Python | Python, Pytest, FastAPI e Requests | 44 |
-| Automação Web com Python | Python, Selenium e Pytest | 24 |
-| Automação Web com Java | Java, Selenium WebDriver e JUnit | 25 |
-| **Total** | | **128** |
+| [QA Crédito Web Java — Quality Engineering](https://github.com/LeticiaGBrito/qa-credito-web-java) | Java 17, Selenium, REST Assured, JUnit 5, Cucumber, Allure, JaCoCo, SonarQube, k6 | 110 |
+| [API de Crédito com Java](https://github.com/LeticiaGBrito/qa-credito-api) | Java, REST Assured, JUnit e Gradle | 35 |
+| [API de Crédito com Python](https://github.com/LeticiaGBrito/qa-credito-api-python) | Python, pytest, FastAPI e Requests | 44 |
+| [Automação Web com Python](https://github.com/LeticiaGBrito/qa-credito-web-python) | Python, Selenium e pytest | 24 |
+| **Total** | | **213** |
 
-Os projetos contemplam práticas como:
+### Projeto principal — QA Crédito Web Java
 
-- Estruturação de frameworks de automação.
+Evolução de uma suíte Web de 25 testes para uma estratégia integrada de Quality Engineering, com **110 testes aprovados na regressão local**, sem falhas, erros ou testes ignorados.
+
+| Categoria | Testes |
+|---|---:|
+| Unitários | 26 |
+| API | 45 |
+| Contrato | 4 |
+| Integração | 6 |
+| Web | 25 |
+| BDD | 4 |
+| **Total** | **110** |
+
+#### Indicadores de qualidade
+
+Resultados da auditoria local da revisão publicada na release v1.0.0:
+
+| Indicador | Resultado |
+|---|---:|
+| JaCoCo — instruções | 87,50% |
+| JaCoCo — branches | 94,12% |
+| JaCoCo — linhas | 86,16% |
+| Regras de negócio — linhas e branches | 100% |
+| SonarQube — cobertura geral | 88,5% |
+| SonarQube — Quality Gate local | Aprovado |
+| SonarQube — issues abertas | 0 |
+| SonarQube — duplicação | 0% |
+| SonarQube — Security Hotspots | 0 |
+
+#### Performance, governança e publicação
+
+- Cinco perfis k6 validados localmente: smoke, load, stress, spike e soak.
+- Smoke pós-merge no GitHub Actions: 26/26 checks aprovados, 0% de falhas HTTP, zero respostas inesperadas e todos os thresholds configurados aprovados.
+- Validação de falhas controladas de testes JUnit, limite de cobertura JaCoCo, threshold k6 e bloqueio de merge pelo check obrigatório.
+- Pipelines de qualidade e performance, relatórios e evidências armazenados como artefatos.
+- Aplicação empacotada com Docker e publicada automaticamente no Render.
+- Release **v1.0.0**, publicada em 15/12/2026, commit `0f196bf`.
+- Health check UP, endpoints públicos verificados e cenários de aprovação, reprovação e dados inválidos validados.
+
+**Acessos:**
+
+- [Repositório e documentação técnica](https://github.com/LeticiaGBrito/qa-credito-web-java)
+- [Pipelines e relatórios — GitHub Actions](https://github.com/LeticiaGBrito/qa-credito-web-java/actions)
+- [Simulador Web](https://qa-credito-web-java.onrender.com/simulador)
+- [Swagger UI](https://qa-credito-web-java.onrender.com/docs)
+- [OpenAPI](https://qa-credito-web-java.onrender.com/openapi.json)
+- [Health check](https://qa-credito-web-java.onrender.com/health)
+- [Release v1.0.0](https://github.com/LeticiaGBrito/qa-credito-web-java/releases/tag/v1.0.0)
+
+> Projeto exclusivamente educacional, com regras e dados fictícios. A análise estática foi executada localmente no SonarQube Community Build. Não foram realizados pentest ou análise SCA. Os testes de performance foram executados em ambientes controlados; seus checks não compõem a contagem dos 213 testes automatizados. A hospedagem gratuita pode demorar no primeiro acesso após inatividade.
+
+### Práticas demonstradas nos projetos
+
+- Estruturação de frameworks de automação e aplicação de Design Patterns.
 - Organização e reutilização de código.
 - Validação de regras de negócio.
 - Testes positivos, negativos e de integração.
@@ -71,7 +125,7 @@ Os projetos contemplam práticas como:
 
 - Apresentação profissional.
 - Competências técnicas.
-- Projetos próprios com código público.
+- Projetos próprios com código público, com destaque para o case QA Crédito Web Java.
 - Relatórios e evidências de testes.
 - Demonstrações de aplicações.
 - Estudos de caso profissionais.

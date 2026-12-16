@@ -14,7 +14,7 @@
 
   <meta
     name="description"
-    content="Portfólio de Letícia Gonçalves Brito Garcia Soares, QA Sênior, QA Automation Engineer e Quality Engineer. Automação Web e APIs REST, Mobile, integrações e qualidade preventiva. Quatro projetos públicos de automação com Java e Python."
+    content="Portfólio de Letícia Gonçalves Brito Garcia Soares, QA Sênior, QA Automation Engineer e Quality Engineer. Automação Web e APIs REST, Mobile, integrações e qualidade preventiva. Quatro projetos públicos com Java e Python, incluindo um case integrado de Quality Engineering com 110 testes automatizados."
   >
 
   <link rel="stylesheet" href="style.css">
@@ -135,8 +135,9 @@
         <h2 class="titulo-secao">Competências técnicas</h2>
 
         <p class="introducao">
-          Conhecimentos que aplico no planejamento dos testes,
-          na automação e na investigação de falhas.
+          Conhecimentos e práticas desenvolvidos na atuação profissional
+          e em projetos próprios, do planejamento e automação de testes
+          à investigação de falhas e avaliação de indicadores de qualidade.
         </p>
 
         <div class="cards">
@@ -144,7 +145,7 @@
             <h3>Automação Web</h3>
 
             <p>
-              Estruturação e manutenção de testes automatizados com Page Objects, métodos reutilizáveis, esperas explícitas e cenários BDD.
+              Estruturação e manutenção de testes automatizados com Page Objects, métodos reutilizáveis, esperas explícitas, cenários BDD e Design Patterns.
             </p>
 
             <p class="card-tecnologias">
@@ -156,7 +157,7 @@
             <h3>APIs e integrações</h3>
 
             <p>
-              Automação e validação de APIs REST, contratos, regras de negócio, respostas HTTP e cenários positivos e negativos.
+              Automação de APIs REST, testes unitários, de contrato e de integração, validação de regras de negócio, respostas HTTP e cenários positivos e negativos.
             </p>
 
             <p class="card-tecnologias">
@@ -168,11 +169,11 @@
             <h3>Linguagens e frameworks</h3>
 
             <p>
-              Desenvolvimento de scripts e suítes de testes, organização de código e geração de relatórios e evidências de execução.
+              Desenvolvimento de suítes de testes, organização de código, execução sequencial e paralela, relatórios, evidências e indicadores de cobertura.
             </p>
 
             <p class="card-tecnologias">
-              Java · Python · JavaScript · JUnit · pytest · Gradle · Allure
+              Java · Python · JavaScript · JUnit · pytest · Gradle · Allure · JaCoCo · SonarQube
             </p>
           </article>
 
@@ -204,7 +205,7 @@
             <h3>Performance e observabilidade</h3>
 
             <p>
-              Execução de cenários de carga e análise de eventos, logs, métricas e tempos de processamento para investigar o comportamento dos sistemas.
+              Execução de cenários de performance (smoke, load, stress, spike e soak), análise de métricas, eventos e logs para investigar o comportamento dos sistemas.
             </p>
 
             <p class="card-tecnologias">
@@ -216,11 +217,11 @@
             <h3>CI/CD e infraestrutura</h3>
 
             <p>
-              Versionamento de código, acompanhamento de pipelines, validação de ambientes e participação em deploys.
+              Versionamento de código, pipelines de testes, proteção de branches, empacotamento em contêineres, validação de ambientes e deploys.
             </p>
 
             <p class="card-tecnologias">
-              Git · GitHub · GitLab · Jenkins · GitHub Actions · AWS · Lambda · DynamoDB · Kubernetes · ArgoCD
+              Git · GitHub · GitLab · Jenkins · GitHub Actions · Docker · AWS · Lambda · DynamoDB · Kubernetes · ArgoCD
             </p>
           </article>
 
@@ -228,7 +229,7 @@
             <h3>Estratégia e gestão de qualidade</h3>
 
             <p>
-              Análise de riscos e requisitos, critérios de aceite, planejamento, gestão de defeitos, documentação e colaboração técnica.
+              Análise de riscos e requisitos, critérios de aceite, planejamento, gestão de defeitos, documentação, colaboração técnica e critérios de qualidade com Quality Gates.
             </p>
 
             <p class="card-tecnologias">
@@ -267,12 +268,167 @@
         <h3 class="subtitulo-grupo">Projetos com código público</h3>
 
         <p class="descricao-grupo">
-          Quatro projetos independentes com 128 testes automatizados: testes de APIs
-          e automação Web com Java e Python, incluindo regras fictícias de crédito,
-          relatórios de execução, integração contínua e demonstrações públicas.
+          Quatro projetos independentes com <strong>213 testes automatizados</strong>,
+          utilizando Java e Python. Os projetos abrangem automação Web, APIs REST
+          e Quality Engineering, com regras fictícias de crédito, evidências,
+          integração contínua e demonstrações públicas. O case principal reúne
+          110 testes automatizados e cinco perfis de performance com k6.
         </p>
 
         <div class="cards cards-projetos">
+          <!-- Projeto principal: QA Crédito Web Java -->
+          <article id="qa-credito-web-java" class="card projeto-card projeto-destaque">
+            <span class="projeto-categoria">
+              Projeto principal · Quality Engineering · Java 17
+            </span>
+
+            <h3>QA Crédito Web Java — Quality Engineering</h3>
+
+            <p class="projeto-resumo">
+              Case educacional que evoluiu de 25 para 110 testes automatizados.
+              Integra um simulador fictício de crédito e sua API REST a uma
+              estratégia de qualidade que abrange regras de negócio, contratos,
+              interface, integração, BDD, performance e publicação automatizada.
+            </p>
+
+            <ul
+              class="projeto-indicadores"
+              aria-label="Destaques do projeto QA Crédito Web Java"
+            >
+              <li>110/110 testes aprovados localmente</li>
+              <li>100% de linhas e branches das regras de negócio</li>
+              <li>88,5% de cobertura geral (SonarQube local)</li>
+              <li>Quality Gate local aprovado</li>
+              <li>Release v1.0.0</li>
+            </ul>
+
+            <p class="projeto-tecnologias">
+              Java 17 · Selenium · REST Assured · JUnit 5 · Cucumber · Gherkin ·
+              Gradle · Allure · JaCoCo · SonarQube · k6 · OpenAPI · Swagger UI ·
+              Docker · GitHub Actions · Render
+            </p>
+
+            <details class="projeto-detalhes">
+              <summary>Ver detalhes técnicos e resultados</summary>
+
+              <div class="projeto-relato">
+                <h4>Estratégia de testes</h4>
+                <p>
+                  Regressão local com 110 testes aprovados, sem falhas, erros
+                  ou testes ignorados: 26 unitários, 45 de API, 4 de contrato,
+                  6 de integração, 25 Web e 4 cenários BDD. Os cenários incluem
+                  aprovação, reprovação, fronteiras, entradas inválidas,
+                  contratos JSON, protocolo HTTP e comportamento do formulário.
+                </p>
+
+                <h4>Arquitetura e execução</h4>
+                <p>
+                  Suíte organizada por categoria, com Page Object Model,
+                  Builder, Factory e Strategy, clientes de API, configurações
+                  e classes de suporte reutilizáveis. A aplicação Java inclui
+                  HttpServer do JDK e regras monetárias com BigDecimal.
+                  Os testes utilizam instâncias locais da aplicação, com
+                  suporte à execução sequencial e paralela, sem depender do
+                  Render ou dos outros projetos.
+                </p>
+
+                <h4>Indicadores de qualidade e evidências</h4>
+                <p>
+                  Na auditoria local da revisão publicada, o JaCoCo registrou
+                  87,50% de instruções, 94,12% de branches e 86,16% de linhas.
+                  As regras de negócio atingiram 100% de linhas e branches.
+                  O SonarQube Community Build local registrou 88,5% de cobertura
+                  geral, Quality Gate aprovado, zero issues abertas, zero
+                  duplicação e zero Security Hotspots. A suíte gera relatórios
+                  Allure, HTML e JUnit XML, além de evidências de falha Web.
+                </p>
+
+                <h4>Performance com k6</h4>
+                <p>
+                  Cinco perfis validados localmente: smoke, load, stress,
+                  spike e soak. Após o merge, o smoke executado no GitHub
+                  Actions registrou 26/26 checks aprovados, 0% de falhas HTTP,
+                  zero respostas inesperadas e todos os thresholds aprovados.
+                  Os testes foram realizados em ambientes controlados.
+                </p>
+
+                <h4>Governança, CI/CD e deploy</h4>
+                <p>
+                  Workflows de qualidade Java e performance no GitHub Actions,
+                  com publicação de relatórios como artefatos. Foram validadas
+                  falhas controladas de testes JUnit, limite de cobertura
+                  JaCoCo, threshold k6 e bloqueio de merge pelo check obrigatório
+                  da branch main. Após a integração, a pipeline de qualidade
+                  e o smoke foram aprovados. A aplicação empacotada com Docker
+                  foi publicada automaticamente no Render.
+                </p>
+
+                <h4>Release e escopo</h4>
+                <p>
+                  Release v1.0.0 publicada em 15/12/2026, commit 0f196bf.
+                  Simulador, Swagger UI, OpenAPI e health check responderam
+                  HTTP 200; o health check retornou UP. Também foram validados
+                  fluxos de aprovação e reprovação e a resposta HTTP 400
+                  para dados inválidos na API. Projeto exclusivamente
+                  educacional, sem pentest ou análise SCA. As métricas e a
+                  aprovação do Quality Gate do SonarQube são da análise local.
+                </p>
+              </div>
+            </details>
+
+            <div class="projeto-links">
+              <a
+                class="botao botao-principal"
+                href="https://github.com/LeticiaGBrito/qa-credito-web-java"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver código do projeto QA Crédito Web Java no GitHub"
+              >
+                Ver código
+              </a>
+
+              <a
+                class="botao botao-secundario"
+                href="https://github.com/LeticiaGBrito/qa-credito-web-java/actions"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver pipelines e relatórios do projeto QA Crédito Web Java"
+              >
+                Testes e relatórios
+              </a>
+
+              <a
+                class="link-projeto"
+                href="https://qa-credito-web-java.onrender.com/simulador"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Abrir o simulador de crédito do projeto Java"
+              >
+                Experimentar simulador de crédito ↗
+              </a>
+
+              <a
+                class="link-projeto"
+                href="https://qa-credito-web-java.onrender.com/docs"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Abrir a documentação Swagger do projeto Java"
+              >
+                Consultar documentação Swagger ↗
+              </a>
+
+              <a
+                class="link-projeto"
+                href="https://github.com/LeticiaGBrito/qa-credito-web-java/releases/tag/v1.0.0"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver a release v1.0.0 do projeto QA Crédito Web Java"
+              >
+                Ver release v1.0.0 ↗
+              </a>
+            </div>
+          </article>
+
           <!-- Projeto API Java -->
           <article class="card projeto-card projeto-destaque">
             <span class="projeto-categoria">
@@ -598,134 +754,6 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Abrir a documentação Swagger do projeto web Python"
-              >
-                Consultar documentação Swagger ↗
-              </a>
-            </div>
-          </article>
-
-          <!-- Projeto de automação web Java -->
-          <article class="card projeto-card projeto-destaque">
-            <span class="projeto-categoria">
-              Projeto educacional · Web · Java
-            </span>
-
-            <h3>Automação Web com Java</h3>
-
-            <p class="projeto-resumo">
-              Automação de um simulador fictício de crédito com Selenium,
-              validando regras de negócio, campos obrigatórios,
-              entradas inválidas e comportamento do formulário.
-            </p>
-
-            <ul
-              class="projeto-indicadores"
-              aria-label="Destaques da automação web com Java"
-            >
-              <li>25 testes automatizados</li>
-              <li>Page Objects</li>
-              <li>CI com Chrome</li>
-            </ul>
-
-            <p class="projeto-tecnologias">
-              Java 17 · Selenium · JUnit 5 · Gradle · WebDriverWait ·
-              BigDecimal · Gson · Swagger UI · Docker ·
-              GitHub Actions · Render
-            </p>
-
-            <details class="projeto-detalhes">
-              <summary>Ver detalhes técnicos</summary>
-
-              <div class="projeto-relato">
-                <h4>Cenários e verificações</h4>
-                <p>
-                  Suíte com 25 testes: 24 cenários do simulador e
-                  1 teste de verificação do ambiente Selenium.
-                  Os cenários contemplam aprovação, reprovação,
-                  valores de fronteira, múltiplos motivos,
-                  campos obrigatórios, entradas inválidas,
-                  formatos decimais e limpeza do formulário.
-                </p>
-
-                <h4>Organização da automação</h4>
-                <p>
-                  Page Objects encapsulam os localizadores e as
-                  ações da interface. A BasePage centraliza
-                  interações reutilizáveis e esperas explícitas
-                  com WebDriverWait. Os testes utilizam JUnit 5,
-                  parametrização e uma nova sessão do Chrome
-                  para cada cenário.
-                </p>
-
-                <h4>Execução independente</h4>
-                <p>
-                  O projeto inclui sua própria aplicação Java,
-                  com HttpServer do JDK e regras monetárias
-                  implementadas com BigDecimal. Os testes do
-                  simulador iniciam o servidor em uma porta local
-                  disponível e o encerram ao final de cada classe,
-                  sem depender dos outros projetos ou do Render.
-                </p>
-
-                <h4>Relatórios e evidências</h4>
-                <p>
-                  O Gradle gera relatórios HTML e JUnit XML.
-                  Uma extensão do JUnit tenta capturar a tela
-                  quando ocorre uma falha de preparação ou execução,
-                  antes do encerramento do navegador. Os PNGs
-                  são salvos separadamente do relatório HTML.
-                </p>
-
-                <h4>Integração contínua e hospedagem</h4>
-                <p>
-                  O GitHub Actions executa os testes em Ubuntu,
-                  com Java 17 e Chrome em modo headless,
-                  disponibilizando relatórios e evidências como
-                  artefatos. A aplicação demonstrativa está
-                  hospedada no Render em uma imagem Docker,
-                  com simulador e documentação Swagger.
-                  Os testes do CI utilizam sua própria instância local.
-                </p>
-              </div>
-            </details>
-
-            <div class="projeto-links">
-              <a
-                class="botao botao-principal"
-                href="https://github.com/LeticiaGBrito/qa-credito-web-java"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver código da automação web com Java no GitHub"
-              >
-                Ver código
-              </a>
-
-              <a
-                class="botao botao-secundario"
-                href="https://github.com/LeticiaGBrito/qa-credito-web-java/actions"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver testes e relatórios da automação web com Java"
-              >
-                Testes e relatórios
-              </a>
-
-              <a
-                class="link-projeto"
-                href="https://qa-credito-web-java.onrender.com/simulador"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Abrir o simulador de crédito do projeto web Java"
-              >
-                Experimentar simulador de crédito ↗
-              </a>
-
-              <a
-                class="link-projeto"
-                href="https://qa-credito-web-java.onrender.com/docs"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Abrir a documentação Swagger do projeto web Java"
               >
                 Consultar documentação Swagger ↗
               </a>
